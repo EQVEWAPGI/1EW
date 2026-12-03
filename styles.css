@@ -1,0 +1,31 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+}
+body{
+    background-image: url(IMG/FONDO_EW.jpg);
+    background-size: cover;
+
+}
+header{
+    margin-top: 10px;
+    border: 2px rgb(131, 49, 63);
+    width: 700px;
+    height: 110px;
+    text-align: center;
+    background-image: url(IMG/6bb82d471ce62f55dd4c8860b8d9c2ac.gif);
+    background-size: 800px 140px;
+    color: rgb(163, 8, 117);
+    padding: 10px;
+    font-size: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+#Act-16{
+border: 2px;
+width: 600px;
+height: 20px;
+margin-top: 50px;
+background-color: rgba(49, 131, 117, 0.288);
+text-align: center;
+padding: 15px;
+}
